@@ -4,7 +4,7 @@ Les pages suivantes donnent diverses informations sur la conception, sur les pra
 
 Conception: TODO
 
-Structure de fichiers: TODO
+[Structure de fichiers](https://github.com/Monitoring-Mtl/Frontend/wiki/Structure-de-fichiers)
 
 Technologies - Cadriciel: TODO
 
