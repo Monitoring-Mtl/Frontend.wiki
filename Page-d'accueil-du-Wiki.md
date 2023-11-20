@@ -1,1 +1,12 @@
 Bienvenue sur le Wiki de l'application de visualisation de MonitoringMTL.
+
+Les pages suivantes donnent diverses informations sur la conception, sur les pratique de DevOps et sur les technologies utilisées.
+
+Conception: TODO
+Structure de fichiers: TODO
+Technologies - Cadriciel: TODO
+Technologies - Cartes interactives: TODO
+Technologies - Graphiques: TODO
+Technologies - Tests automatisés: TODO
+Pipeline CI/CD: TODO
+
