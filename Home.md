@@ -4,11 +4,11 @@ Les pages suivantes donnent diverses informations sur la conception, sur les pra
 
 Conception: TODO
 
-[Structure de fichiers](https://github.com/Monitoring-Mtl/Frontend/wiki/Structure-de-fichiers)
+[Structure de fichiers](./Structure-de-fichiers)
 
 Technologies - Cadriciel: TODO
 
-[Technologies - Cartes interactives](https://github.com/Monitoring-Mtl/Frontend/wiki/Technologies-%E2%80%90-Cartes-interactives)
+[Technologies - Cartes interactives](./Technologies-%E2%80%90-Cartes-interactives)
 
 [Technologies - Graphiques](./Technologies-%E2%80%90-Graphiques)
 
