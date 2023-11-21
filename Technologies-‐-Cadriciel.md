@@ -1,4 +1,4 @@
-# Les technolgies utilisées à titre de cadriciels pour l'application
+# Cacriciel et autre technologies utilisées pour l'application
 
 ## React et Next.js
 
