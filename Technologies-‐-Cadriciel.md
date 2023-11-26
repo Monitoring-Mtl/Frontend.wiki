@@ -23,7 +23,7 @@ Tailwind est une librairie de styles qui nous permet de styliser rapidement notr
 
 ### MUI
 
-TODO
+MUI est une librairie qui contient des composants pré-stylisés et construits en suivant les meilleures pratiques du web. Cela accélère le développement du layout et des composants. Cela nous permet aussi de suivre plus facilement les directives d'accessibilité web (voir WCAG). MUI est facilement personnalisable. Nous pouvons définir nos propres composants qui utilisent les composant MUI, mais en modifiant le style ou les contrôles. Le composant du fichier ```Button.tsx``` est un bon exemple.
 
 ### Autre librairie 1
 
