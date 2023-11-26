@@ -11,11 +11,15 @@ https://www.theodinproject.com/lessons/node-path-react-new-setting-up-a-react-en
 
 Après avoir exploré les cadriciels alternatifs, nous pensons que Next.js était le meilleur choix pour le projet à cause de l'expérience React de l'équipe, la structure modulaire de Next.js et le fait que Next.js est supporté par un grand nombre d'utilisateurs.
 
+### Détails supplémentaires
+
+Le site web local se rafraîchit automatiquement quand le code est sauvegardé. Notre philosophie est que le dossier ```components``` contient des composants utilisés dans les ```layouts```, et les ```layouts``` sont utilisés dans les pages. Les ```components``` sont de petits éléments. Ce sont aussi nos implémentation personnalisés de composants venant d'autres librairies.
+
 ## Librairies complémentaires
 
 ### Tailwind
 
-TODO
+Tailwind est une librairie de styles qui nous permet de styliser rapidement notre site en utilisant des noms de classes appliqués à des balises HTML. Son jumeau est Bootstrap. Nous avons choisi Tailwind, car l'équipe avait plus d'expérience dans celle-ci. Bootstrap et Tailwind sont presque équivalent, nous trouvons cependant qu'il est plus facile d'appliquer des thèmes de couleur personnalisés sur Tailwind. Nous tentions d'éviter le plus possible d'utiliser Tailwind dans les pages. L'idéal est de l'utiliser dans les composants afin de réduire la duplication de code. Définir le style dans un composant modulaire afin de pouvoir l'utiliser partout est semblable à créer une classe CSS et l'appliquer sur une balise HTML, donc nous évitions de créer des classes CSS afin que le style soit le plus possible uniforme, au niveau de Tailwind, en évitant du CSS pur.
 
 ### MUI
 
