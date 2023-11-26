@@ -31,6 +31,6 @@ Formik est une librairie qui nous aide à gérer les formulaire. Le composant ``
 
 ### Yup
 
-Yup est une librairie qui nous aide à valider les formulaires. Nous définissons un schéma yup qui représente les champs du formulaire, nous ajoutons des validations sur les champs du formulaire et définissons les messages d'erreur pour chaque validation. Le schéma yup peut être passé à Formik, et ce dernier pourra utiliser le schéma yup pour faire la validation du formulaire automatiquement. Yup n'est pas utilisé dans le projet pour l'instant, mais un exemple est disponible dans le fichier ```SelectBusLineForm.tsx```.
+Yup est une librairie qui nous aide à valider les formulaires. Nous définissons un schéma yup qui représente les champs du formulaire, nous ajoutons des validations sur les champs du formulaire et définissons les messages d'erreur pour chaque validation. Le schéma yup peut être passé à Formik, et ce dernier pourra utiliser le schéma yup pour faire la validation du formulaire automatiquement. Aux dernières nouvelles, yup n'est pas utilisé dans le projet pour l'instant, mais un exemple est disponible dans le fichier ```SelectBusLineForm.tsx```.
 
 
