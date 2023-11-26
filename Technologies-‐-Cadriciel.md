@@ -25,11 +25,11 @@ Tailwind est une librairie de styles qui nous permet de styliser rapidement notr
 
 MUI est une librairie qui contient des composants pré-stylisés et construits en suivant les meilleures pratiques du web. Cela accélère le développement du layout et des composants. Cela nous permet aussi de suivre plus facilement les directives d'accessibilité web (voir WCAG). MUI est facilement personnalisable. Nous pouvons définir nos propres composants qui utilisent les composant MUI, mais en modifiant le style ou les contrôles. Le composant du fichier ```Button.tsx``` est un bon exemple.
 
-### Autre librairie 1
+### Formik
 
-TODO
+Formik est une librairie qui nous aide à gérer les formulaire. Le composant ```<Formik>``` nous offre des contrôles sur l'initialisation du formulaire, la validation du formulaire, la soumission du formulaire, la modification du formulaire, les erreurs des champs du formulaire, et bien d'autres. Un exemple est disponible dans le fichier ```SelectBusLineForm.tsx```.
 
-### Autre librairie n
+### Yup
 
-TODO
+Yup est une librairie qui nous aide à valider les formulaires. Nous définissons un schéma yup qui représente les champs du formulaire, nous ajoutons des validations sur les champs du formulaire et définissons les messages d'erreur pour chaque validation. Le schéma yup peut être passé à Formik, et ce dernier pourra utiliser le schéma yup pour faire la validation du formulaire automatiquement.
 
