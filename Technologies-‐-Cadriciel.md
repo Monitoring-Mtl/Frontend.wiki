@@ -27,7 +27,7 @@ MUI est une librairie qui contient des composants pré-stylisés et construits e
 
 ### Formik
 
-Formik est une librairie qui nous aide à gérer les formulaire. Le composant ```<Formik>``` nous offre des contrôles sur l'initialisation du formulaire, la validation du formulaire, la soumission du formulaire, la modification du formulaire, les erreurs des champs du formulaire, et bien d'autres. Un exemple est disponible dans le fichier ```SelectBusLineForm.tsx```.
+Formik est une librairie qui nous aide à gérer les formulaire. Le composant ```<Formik>``` nous offre des contrôles sur l'initialisation du formulaire, la validation du formulaire, la soumission du formulaire, la modification du formulaire, les erreurs des champs du formulaire, et bien d'autres. Formik nous a permis de ne pas avoir à définir manuellement la logique de bas niveau des formulaires. Un exemple est disponible dans le fichier ```SelectBusLineForm.tsx```.
 
 ### Yup
 
