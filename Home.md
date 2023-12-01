@@ -14,4 +14,4 @@ Conception: TODO
 
 Technologies - Tests automatisés: TODO
 
-Pipeline CI/CD: TODO
+[Pipeline CI/CD](https://github.com/Monitoring-Mtl/Frontend/wiki/Pipeline-CI-CD)
