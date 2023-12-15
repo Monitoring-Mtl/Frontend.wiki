@@ -14,4 +14,6 @@ Les pages suivantes donnent diverses informations sur la conception, sur les pra
 
 [Technologies - Tests automatisés](./Technologies-Tests-automatisés)
 
-[Pipeline CI/CD](https://github.com/Monitoring-Mtl/Frontend/wiki/Pipeline-CI-CD)
+[Pipeline CI/CD](./Pipeline-CI-CD)
+
+[Troubleshooting](./Troubleshooting)
