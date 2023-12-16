@@ -1,4 +1,5 @@
 TODO ajouter diagrammes
+
 La conception à haut niveau de l’application est illustrée par le diagramme suivant.
 
 D’entrée de jeu, pour faire les visualisations à l’aide d’une carte et des différents graphiques, un format de présentation style tableau de bord était très approprié. Notre application a donc été conçue pour être un tableau de bord affiché sur une seule page. Cette page est composée d’un formulaire avec les contrôles, de la carte et des graphiques. Elle utilise également un service qui permet de communiquer avec l’application dorsale de l’équipe 1 pour obtenir les données. Ce service utilise des fonctions qui se basent sur le patron de conception factory pour créer les objets de données qui seront utilisés par les visualisations. 
