@@ -2,7 +2,7 @@
 
 Les pages suivantes donnent diverses informations sur la conception, sur les pratique et outils de DevOps et sur les technologies utilisées.
 
-[Onboarding](./Onboarding)
+[Conception](./Conception)
 
 [Structure de fichiers](./Structure-de-fichiers)
 
