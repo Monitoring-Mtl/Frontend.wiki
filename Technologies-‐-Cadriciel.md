@@ -13,7 +13,7 @@ Après avoir exploré les cadriciels alternatifs, nous pensons que Next.js étai
 
 ### Détails supplémentaires
 
-Le site web local se rafraîchit automatiquement quand le code est sauvegardé. Notre philosophie est que le dossier ```components``` contient des composants utilisés dans les ```layouts```, et les ```layouts``` sont utilisés dans les pages. Les ```components``` sont de petits éléments. Ce sont aussi nos implémentation personnalisés de composants venant d'autres librairies.
+Le site web local se rafraîchit automatiquement quand le code est sauvegardé. Notre philosophie est que le dossier ```components``` contient des composants utilisés dans les ```layouts```, et les ```layouts``` sont utilisés dans les pages. Les ```components``` sont de petits éléments. Ce sont aussi nos implémentations personnalisées de composants venant d'autres librairies.
 
 ## Librairies complémentaires
 
@@ -23,10 +23,10 @@ Tailwind est une librairie de styles qui nous permet de styliser rapidement notr
 
 ### MUI
 
-MUI est une librairie qui contient des composants pré-stylisés et construits en suivant les meilleures pratiques du web. Cela accélère le développement du layout et des composants. Cela nous permet aussi de suivre plus facilement les directives d'accessibilité web (voir WCAG). MUI est facilement personnalisable. Nous pouvons définir nos propres composants qui utilisent les composant MUI, mais en modifiant le style ou les contrôles. Le composant du fichier ```Button.tsx``` est un bon exemple.
+MUI est une librairie qui contient des composants pré-stylisés et construits en suivant les meilleures pratiques du web. Cela accélère le développement du layout et des composants. Cela nous permet aussi de suivre plus facilement les directives d'accessibilité web (voir WCAG). MUI est facilement personnalisable. Nous pouvons définir nos propres composants qui utilisent les composants MUI, mais en modifiant le style ou les contrôles. Le composant du fichier ```Button.tsx``` est un bon exemple.
 
 ### Formik
 
-Formik est une librairie qui nous aide à gérer les formulaire. Le composant ```<Formik>``` nous offre des contrôles sur l'initialisation du formulaire, la validation du formulaire, la soumission du formulaire, la modification du formulaire, les erreurs des champs du formulaire, et bien d'autres. Formik nous a permis de ne pas avoir à définir manuellement la logique de bas niveau des formulaires. Un exemple est disponible dans le fichier ```SelectBusLineForm.tsx```.
+Formik est une librairie qui nous aide à gérer les formulaires. Le composant ```<Formik>``` nous offre des contrôles sur l'initialisation du formulaire, la validation du formulaire, la soumission du formulaire, la modification du formulaire, les erreurs des champs du formulaire, et bien d'autres. Formik nous a permis de ne pas avoir à définir manuellement la logique de bas niveau des formulaires. Un exemple est disponible dans le fichier ```SelectBusLineForm.tsx```.
 
 
