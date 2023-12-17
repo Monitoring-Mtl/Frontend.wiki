@@ -13,7 +13,7 @@ Après avoir exploré les cadriciels alternatifs, nous pensons que Next.js étai
 
 ### Détails supplémentaires
 
-Le site web local se rafraîchit automatiquement quand le code est sauvegardé. Notre philosophie est que le dossier ```components``` contient des composants utilisés dans les ```layouts```, et les ```layouts``` sont utilisés dans les pages. Les ```components``` sont de petits éléments. Ce sont aussi nos implémentations personnalisées de composants venant d'autres librairies.
+Le site web local se rafraîchit automatiquement quand le code est sauvegardé. Notre organisation de l’arborescence est que le dossier ```components``` contient des composants utilisés dans les ```layouts```, et les ```layouts``` sont utilisés dans les pages. Les ```components``` sont de petits éléments. Ce sont aussi nos implémentations personnalisées de composants venant d'autres librairies.
 
 ## Librairies complémentaires
 
