@@ -11,5 +11,13 @@ nvm use 14.17.3
 nvm ls
 ```
 
-npm update if getting : npm ERR! `npm ci` can only install packages when your package.json and package-lock.json or npm-shrinkwrap.json are in sync. Please update your lock file with `npm install` before continuing.
-2023-11-09T00:46:09.052Z [WARNING]: npm ERR!
+## Problème de désynchronisation de package.json et package-lock.json
+L'erreur ressemble à celle-ci:
+```
+npm ERR! `npm ci` can only install packages when your package.json and package-lock.json or npm-shrinkwrap.json are in sync.
+```
+Pour régler cette erreur, il suffit de s'assurer d'exécuter:
+```
+npm i
+```
+Cela devrait mettre à jour package-lock.json et régler le problème.
