@@ -2,6 +2,7 @@
 
 ## Problème de version de node
 Pour régler un problème de version de node, vous pouvez soit mettre à jour node, ou utilisé [nvm](https://github.com/coreybutler/nvm-windows)
+
 Exemples de commandes:
 ```
 nvm install 14.17.3
